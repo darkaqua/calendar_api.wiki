@@ -1,28 +1,28 @@
-# calendar_api API REST docs
+# API REST docs
 
 ### PUT
-* [Company](./PUT/Company)
+|Path|Descripción|
+|:--|---|
+|[Company](./PUT_Company)| Crea una compañia |
 
 ### DELETE
-* [Company](./DELETE/Company)
-   * [User](./DELETE/Company_User)
+|Path|Descripción|
+|:--|---|
+|[Company](./DELETE_Company)| Elimina una compañia |
+|**Company**/[User](./DELETE_Company_User)| Elimina a un usuario dentro de una compañia |
 
 ### POST
-* Company
-   * Invitation
-      * [Response](./POST/Company_Invitation_Response)
-      * [Invite](./POST/Company_Invitation_Invite)
-* Account
-   * [Login](./POST/Company_Account_Login)
-   * [Register](./POST/Company_Account_Register)
+|Path|Descripción|
+|:--|---|
+|**Company/Invitation/**[Response](./POST_Company_Invitation_Response)| Responde a una invitación para unirse a una compañia |
+|**Company/Invitation/**[Invite](./POST_Company_Invitation_Invite)| Permite enviar una invitación para unirse a una compañia |
+|**Account/**[Login](./POST_Company_Account_Login)| Permite realizar un login |
+|**Account/**[Register](./POST_Company_Account_Register)| Permite registrar una cuente|
 
 ### GET
-* Company
-   * [User-Permissions](./GET/Company_User-Permissions)
-* User
-   * [Invitations](./GET/User_Invitations)
-   * [Search](./GET/User_Search)
-* Info
-   * [Version](./GET/Info_Version)
-* [User](./GET/User)
-* [Country-List](./GET/Country-List)
+|Path|Descripción|
+|:--|---|
+|[User](./GET/User)| Devuelve información de un usuario |
+|**User**/[Invitations](./GET_User_Invitations)| Devuelve las invitaciones actuales del usuario |
+|**User**/[Search](./GET_User_Search)| Devuelve un array de nombres de usuario en función de una busqueda |
+|**Info**/[Version](./GET_Info_Version)| Devuelve la versión actual de la API |
