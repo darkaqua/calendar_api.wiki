@@ -1,12 +1,7 @@
-## User
-
-`Devuele la información del usuario`
-
-Solicitud
-
 ```
 GET /User
 ```
+
 
 Parametros
 
