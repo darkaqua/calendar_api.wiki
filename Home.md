@@ -9,20 +9,20 @@
 |Path|Descripción|
 |:--|---|
 |[Company](./DELETE_Company)| Elimina una compañia |
-|**Company**/[User](./DELETE_Company_User)| Elimina a un usuario dentro de una compañia |
+|Company/[User](./DELETE_Company_User)| Elimina a un usuario dentro de una compañia |
 
 ### POST
 |Path|Descripción|
 |:--|---|
-|**Company/Invitation/**[Response](./POST_Company_Invitation_Response)| Responde a una invitación para unirse a una compañia |
-|**Company/Invitation/**[Invite](./POST_Company_Invitation_Invite)| Permite enviar una invitación para unirse a una compañia |
-|**Account/**[Login](./POST_Company_Account_Login)| Permite realizar un login |
-|**Account/**[Register](./POST_Company_Account_Register)| Permite registrar una cuente|
+|Company/Invitation/[Response](./POST_Company_Invitation_Response)| Responde a una invitación para unirse a una compañia |
+|Company/Invitation/[Invite](./POST_Company_Invitation_Invite)| Permite enviar una invitación para unirse a una compañia |
+|Account/[Login](./POST_Company_Account_Login)| Permite realizar un login |
+|Account/[Register](./POST_Company_Account_Register)| Permite registrar una cuente|
 
 ### GET
 |Path|Descripción|
 |:--|---|
 |[User](./GET/User)| Devuelve información de un usuario |
-|**User**/[Invitations](./GET_User_Invitations)| Devuelve las invitaciones actuales del usuario |
-|**User**/[Search](./GET_User_Search)| Devuelve un array de nombres de usuario en función de una busqueda |
-|**Info**/[Version](./GET_Info_Version)| Devuelve la versión actual de la API |
+|User/[Invitations](./GET_User_Invitations)| Devuelve las invitaciones actuales del usuario |
+|User/[Search](./GET_User_Search)| Devuelve un array de nombres de usuario en función de una busqueda |
+|Info/[Version](./GET_Info_Version)| Devuelve la versión actual de la API |
