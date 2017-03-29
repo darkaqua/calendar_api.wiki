@@ -1,7 +1,3 @@
-## Company/Invitation/Response
-
-`Permite dar una respuesta a la posible invitación de la compañia`
-
 Solicitud
 
 ```
