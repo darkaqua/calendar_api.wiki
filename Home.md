@@ -1,13 +1,13 @@
 # calendar_api API REST docs
 
-## PUT
+### PUT
 * [Company](./PUT/Company)
 
-## DELETE
+### DELETE
 * [Company](./DELETE/Company)
    * [User](./DELETE/Company_User)
 
-## POST
+### POST
 * Company
    * Invitation
       * [Response](./POST/Company_Invitation_Response)
@@ -16,7 +16,7 @@
    * [Login](./POST/Company_Account_Login)
    * [Register](./POST/Company_Account_Register)
 
-## GET
+### GET
 * Company
    * [User-Permissions](./GET/Company_User-Permissions)
 * User
