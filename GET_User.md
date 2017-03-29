@@ -1,7 +1,8 @@
+Solicitud
+
 ```
 GET /User
 ```
-
 
 Parametros
 
