@@ -22,7 +22,7 @@
 ### GET
 |Path|Descripción|
 |:--|---|
-|[User](./GET/User)| Devuelve información de un usuario |
+|[User](./GET_User)| Devuelve información de un usuario |
 |User/[Invitations](./GET_User_Invitations)| Devuelve las invitaciones actuales del usuario |
 |User/[Search](./GET_User_Search)| Devuelve un array de nombres de usuario en función de una busqueda |
 |Info/[Version](./GET_Info_Version)| Devuelve la versión actual de la API |
