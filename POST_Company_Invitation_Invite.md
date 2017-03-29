@@ -1,7 +1,3 @@
-## Company/Invitation/Invite
-
-`Permite invitar a un usuario a una compañia`
-
 Solicitud
 
 ```
