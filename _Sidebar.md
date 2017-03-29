@@ -12,7 +12,7 @@
 - Account/[Register](./POST_Company_Account_Register)
 
 **GET**
-- [User](./GET/User)
+- [User](./GET_User)
 - User/[Invitations](./GET_User_Invitations)
 - User/[Search](./GET_User_Search)
 - Info/[Version](./GET_Info_Version)
