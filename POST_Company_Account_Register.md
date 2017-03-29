@@ -1,5 +1,3 @@
-## Account/Register
-
 Solicitud
 
 ```
