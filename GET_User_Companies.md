@@ -16,6 +16,7 @@ Respuesta
       "telephone": "",
       "address": "",
       "postal_code": "",
+      "members": 1,,
       "country": {
          "name": "España",
          "code": "ES"
@@ -30,6 +31,7 @@ Respuesta
       "telephone": "",
       "address": "",
       "postal_code": "",
+      "members": 1,,
       "country": {
          "name": "Francia",
          "code": "FR"
