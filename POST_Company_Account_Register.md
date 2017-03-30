@@ -14,7 +14,7 @@ Parametros
 | | re_email | String | Coincidencia con Email |
 | | password | String | Se permite cualquier caracter, entre 8-32 chars de longitud |
 | | re_password | String | Coincidencia con Password |
-|-| telephone | String | 10 chars máx |
+| | telephone | String | 10 chars máx |
 |-| city | String | Limitado a lista de ciudades |
 |-| postal_code | String | 10 chars máx |
 | | country | String | Limitado a lista de paises |
