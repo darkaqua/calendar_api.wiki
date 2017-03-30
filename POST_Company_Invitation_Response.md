@@ -16,6 +16,6 @@ Response
 ```JSON
 {
     "valid": false,
-    "message": "La solcitud no existe"
+    "message": "La solicitud no existe"
 }
 ```
