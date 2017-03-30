@@ -14,6 +14,7 @@
 **GET**
 - [User](./GET_User)
 - User/[Invitations](./GET_User_Invitations)
+- User/[Companies](./GET_User_Companies)
 - User/[Search](./GET_User_Search)
 - Info/[Version](./GET_Info_Version)
 - [Country-List](./GET_Country_List)
