@@ -27,5 +27,6 @@
 |User/[Companies](./GET_User_Companies)| Devuelve información de las compañias a las que pertenece el usuario |
 |User/[Search](./GET_User_Search)| Devuelve un array de nombres de usuario en función de una busqueda |
 |[Company](./GET_Company)| Devuelve información de una compañia concreta |
+|Company/[Users](./GET_Company_Users)| Devuelve los usuarios de una compañia concreta |
 |Info/[Version](./GET_Info_Version)| Devuelve la versión actual de la API |
 |[Country-List](./GET_Country_List)| Devuelve los paises y sus códigos disponibles |
