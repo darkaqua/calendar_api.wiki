@@ -17,5 +17,6 @@
 - User/[Companies](./GET_User_Companies)
 - User/[Search](./GET_User_Search)
 - [Company](./GET_Company)
+- Company/[Users](./GET_Company_Users)
 - Info/[Version](./GET_Info_Version)
 - [Country-List](./GET_Country_List)
