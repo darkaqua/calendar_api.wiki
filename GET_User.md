@@ -15,20 +15,17 @@ Respuesta
 (Respuesta desde el mismo usuario)
 ```Json
 {
-    "valid": true,
-    "user_uuid": "96d211ac-a7dd-4301-983d-2b386c227a11",
-    "content": {
-        "name": "Pablo G.",
-        "username": "pagoru",
-        "telephone": "666777888",
-        "city": "",
-        "postal_code": "",
-        "email": "pagoru@gmail.com",
-        "register_timestamp": "2017-03-22T15:58:47.000Z",
-        "country": {
-            "name": "España",
-            "code": "ES"
-        }
+    "name": "Pablo G.",
+    "uuid": "96d211ac-a7dd-4301-983d-2b386c227a11",
+    "username": "pagoru",
+    "telephone": "666777888",
+    "city": "",
+    "postal_code": "",
+    "email": "pagoru@gmail.com",
+    "register_timestamp": "2017-03-22T15:58:47.000Z",
+    "country": {
+        "name": "España",
+        "code": "ES"
     }
 }
 ```
@@ -37,11 +34,9 @@ Respuesta
 ```Json
 {
     "valid": true,
-    "user_uuid": "96d211ac-a7dd-4301-983d-2b386c227a11",
-    "content": {
-        "name": "afeafas",
-        "username": "pagoru2",
-        "register_timestamp": "2017-03-23T14:52:27.000Z"
-    }
+    "uuid": "96d211ac-a7dd-4301-983d-2b386c227a11",
+    "name": "afeafas",
+    "username": "pagoru2",
+    "register_timestamp": "2017-03-23T14:52:27.000Z"
 }
 ```
