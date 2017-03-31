@@ -7,7 +7,7 @@ Parametros
 
 | Nombre | Tipo | Descripción |
 |---|---|:--:|
-| uuid | UUID | Identificado único de la compañia |
+| uuid | UUID | Identificador único de la compañia |
 
 Respuesta
 
