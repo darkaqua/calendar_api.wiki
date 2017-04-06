@@ -1,5 +1,6 @@
 **PUT**
 - [Company](./PUT_Company)
+- Company/[Group](./PUT_Company_Group)
 
 **DELETE**
 - [Company](./DELETE_Company)
