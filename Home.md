@@ -4,6 +4,7 @@
 |Path|Descripción|
 |:--|---|
 |[Company](./PUT_Company)| Crea una compañia |
+|Company/[Group](./PUT_Company_Group)| Crea un grupo dentro de una compañia |
 
 ### DELETE
 |Path|Descripción|
