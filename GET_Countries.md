@@ -1,7 +1,7 @@
 Response
 
 ```
-GET /Country-List
+GET /Countries
 ```
 
 Respuesta
