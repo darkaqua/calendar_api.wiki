@@ -1,6 +1,6 @@
 Solicitud
 ```
-GET /User/Search
+POST /User/Search
 ```
 
 Parametros
