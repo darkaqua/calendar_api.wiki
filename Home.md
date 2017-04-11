@@ -11,6 +11,7 @@
 |:--|---|
 |[Company](./DELETE_Company)| Elimina una compañia |
 |Company/[User](./DELETE_Company_User)| Elimina a un usuario dentro de una compañia |
+|Company/[Group](./DELETE_Company_Group)| Elimina un grupo dentro de una compañia |
 
 ### POST
 |Path|Descripción|
