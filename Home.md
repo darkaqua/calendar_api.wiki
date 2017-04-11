@@ -15,6 +15,7 @@
 ### POST
 |Path|Descripción|
 |:--|---|
+|User/[Search](./POST_User_Search)| Devuelve un array de nombres de usuario en función de una busqueda |
 |Company/Invitation/[Response](./POST_Company_Invitation_Response)| Responde a una invitación para unirse a una compañia |
 |Company/Invitation/[Invite](./POST_Company_Invitation_Invite)| Permite enviar una invitación para unirse a una compañia |
 |Account/[Login](./POST_Company_Account_Login)| Permite realizar un login |
@@ -26,8 +27,7 @@
 |[User](./GET_User)| Devuelve información de un usuario |
 |User/[Invitations](./GET_User_Invitations)| Devuelve las invitaciones actuales del usuario |
 |User/[Companies](./GET_User_Companies)| Devuelve información de las compañias a las que pertenece el usuario |
-|User/[Search](./GET_User_Search)| Devuelve un array de nombres de usuario en función de una busqueda |
 |[Company](./GET_Company)| Devuelve información de una compañia concreta |
 |Company/[Users](./GET_Company_Users)| Devuelve los usuarios de una compañia concreta |
 |Info/[Version](./GET_Info_Version)| Devuelve la versión actual de la API |
-|[Country-List](./GET_Country_List)| Devuelve los paises y sus códigos disponibles |
+|[Countries](./GET_Countries)| Devuelve los paises y sus códigos disponibles |
