@@ -8,7 +8,7 @@
 - Company/[Group](./DELETE_Company_Group)
 
 **POST**
-- User/[Search](./GET_User_Search)
+- User/[Search](./POST_User_Search)
 - Company/Invitation/[Response](./POST_Company_Invitation_Response)
 - Company/Invitation/[Invite](./POST_Company_Invitation_Invite)
 - Account/[Login](./POST_Company_Account_Login)
@@ -21,4 +21,4 @@
 - [Company](./GET_Company)
 - Company/[Users](./GET_Company_Users)
 - Info/[Version](./GET_Info_Version)
-- [Country-List](./GET_Country_List)
+- [Countries](./GET_Countries)
