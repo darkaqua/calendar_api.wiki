@@ -20,6 +20,7 @@
 - [User](./GET_User)
 - User/[Invitations](./GET_User_Invitations)
 - User/[Companies](./GET_User_Companies)
+- User/Company/[Groups](./GET_User_Company_Groups)
 - [Company](./GET_Company)
 - Company/[Users](./GET_Company_Users)
 - Info/[Version](./GET_Info_Version)
