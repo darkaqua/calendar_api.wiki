@@ -5,6 +5,7 @@
 |:--|---|
 |[Company](./PUT_Company)| Crea una compañia |
 |Company/[Group](./PUT_Company_Group)| Crea un grupo dentro de una compañia |
+|Company/Group/[User](./PUT_Company_Group_User)| Añade un usuario dentro de un grupo de una compañia |
 
 ### DELETE
 |Path|Descripción|
@@ -12,6 +13,7 @@
 |[Company](./DELETE_Company)| Elimina una compañia |
 |Company/[User](./DELETE_Company_User)| Elimina a un usuario dentro de una compañia |
 |Company/[Group](./DELETE_Company_Group)| Elimina un grupo dentro de una compañia |
+|Company/Group/[User](./DLETE_Company_Group_User)| Elimina un usuario dentro de un grupo de una compañia |
 
 ### POST
 |Path|Descripción|
