@@ -3,7 +3,7 @@ Solicitud
 DELETE /Company/Group/User
 ```
 
-Parametros
+Parametros - QUERY
 
 | Nombre | Tipo | Descripción |
 |---|---|:--:|
