@@ -4,7 +4,7 @@ Solicitud
 POST /Account/Register
 ```
 
-Parametros
+Parametros `JSON`
 
 | - | Nombre | Tipo | Descripción |
 |---|---|---|---|
