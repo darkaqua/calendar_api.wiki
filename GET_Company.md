@@ -3,7 +3,7 @@ Solicitud
 GET /Company
 ```
 
-Parametros
+Parametros `QUERY`
 
 | Nombre | Tipo | Descripción |
 |---|---|:--:|
