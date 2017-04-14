@@ -30,6 +30,7 @@
 |[User](./GET_User)| Devuelve información de un usuario |
 |User/[Invitations](./GET_User_Invitations)| Devuelve las invitaciones actuales del usuario |
 |User/[Companies](./GET_User_Companies)| Devuelve información de las compañias a las que pertenece el usuario |
+|User/Company/[Groups](./GET_User_Company_Groups)| Devuelve información de los grupos de una compañia concreta de los que pertenece el usuario |
 |[Company](./GET_Company)| Devuelve información de una compañia concreta |
 |Company/[Users](./GET_Company_Users)| Devuelve los usuarios de una compañia concreta |
 |Info/[Version](./GET_Info_Version)| Devuelve la versión actual de la API |
