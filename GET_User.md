@@ -4,7 +4,7 @@ Solicitud
 GET /User
 ```
 
-Parametros
+Parametros `QUERY`
 
 | Nombre | Tipo | Descripción |
 |---|---|:--:|
