@@ -4,7 +4,7 @@ Solicitud
 POST /Company/Invitation/Invite
 ```
 
-Parametros
+Parametros `JSON`
 
 | Nombre | Tipo | Descripción |
 |---|---|---|
