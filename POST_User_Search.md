@@ -3,7 +3,7 @@ Solicitud
 POST /User/Search
 ```
 
-Parametros - JSON
+Parametros `JSON`
 
 | Nombre | Tipo | Descripción |
 |---|---|:--:|
