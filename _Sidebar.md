@@ -1,11 +1,13 @@
 **PUT**
 - [Company](./PUT_Company)
 - Company/[Group](./PUT_Company_Group)
+- Company/Group/[User](./PUT_Company_Group_User)
 
 **DELETE**
 - [Company](./DELETE_Company)
 - Company/[User](./DELETE_Company_User)
 - Company/[Group](./DELETE_Company_Group)
+- Company/Group/[User](./DELETE_Company_Group_User)
 
 **POST**
 - User/[Search](./POST_User_Search)
