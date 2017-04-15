@@ -33,5 +33,6 @@
 |User/Company/[Groups](./GET_User_Company_Groups)| Devuelve información de los grupos de una compañia concreta de los que pertenece el usuario |
 |[Company](./GET_Company)| Devuelve información de una compañia concreta |
 |Company/[Users](./GET_Company_Users)| Devuelve los usuarios de una compañia concreta |
+|Company/[Groups](./GET_Company_Groups)| Devuelve los grupos de una compañia concreta |
 |Info/[Version](./GET_Info_Version)| Devuelve la versión actual de la API |
 |[Countries](./GET_Countries)| Devuelve los paises y sus códigos disponibles |
