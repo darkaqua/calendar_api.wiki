@@ -21,8 +21,8 @@
 |User/[Search](./POST_User_Search)| Devuelve un array de nombres de usuario en función de una busqueda |
 |Company/Invitation/[Response](./POST_Company_Invitation_Response)| Responde a una invitación para unirse a una compañia |
 |Company/Invitation/[Invite](./POST_Company_Invitation_Invite)| Permite enviar una invitación para unirse a una compañia |
-|Account/[Login](./POST_Company_Account_Login)| Permite realizar un login |
-|Account/[Register](./POST_Company_Account_Register)| Permite registrar una cuente|
+|Account/[Login](./POST_Account_Login)| Permite realizar un login |
+|Account/[Register](./POST_Account_Register)| Permite registrar una cuente|
 |Account/[Validator](./POST_Account_Validator)| Permite verificar si las credenciales del usuario son validas |
 
 ### GET
