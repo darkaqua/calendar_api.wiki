@@ -23,6 +23,7 @@
 |Company/Invitation/[Invite](./POST_Company_Invitation_Invite)| Permite enviar una invitación para unirse a una compañia |
 |Account/[Login](./POST_Company_Account_Login)| Permite realizar un login |
 |Account/[Register](./POST_Company_Account_Register)| Permite registrar una cuente|
+|Account/[Validator](./POST_Account_Validator)| Permite verificar si las credenciales del usuario son validas |
 
 ### GET
 |Path|Descripción|
