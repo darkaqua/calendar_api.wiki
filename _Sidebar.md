@@ -13,8 +13,9 @@
 - User/[Search](./POST_User_Search)
 - Company/Invitation/[Response](./POST_Company_Invitation_Response)
 - Company/Invitation/[Invite](./POST_Company_Invitation_Invite)
-- Account/[Login](./POST_Company_Account_Login)
-- Account/[Register](./POST_Company_Account_Register)
+- Account/[Login](./POST_Account_Login)
+- Account/[Register](./POST_Account_Register)
+- Account/[Validator](./POST_Account_Validator)
 
 **GET**
 - [User](./GET_User)
