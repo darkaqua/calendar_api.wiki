@@ -4,11 +4,9 @@ Solicitud
 GET /User
 ```
 
-Parametros `QUERY`
-
 | Nombre | Tipo | Descripción |
 |---|---|:--:|
-| uuid | UUID | UUID del usuario del que se quiere recuperar informacion |
+| user_uuid | UUID | UUID del usuario del que se quiere recuperar informacion |
 
 Respuesta
 
