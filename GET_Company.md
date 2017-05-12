@@ -3,11 +3,11 @@ Solicitud
 GET /Company
 ```
 
-Parametros `QUERY`
+Parametros
 
 | Nombre | Tipo | Descripción |
 |---|---|:--:|
-| uuid | UUID | Identificador único de la compañia |
+| company_uuid | UUID | Identificador único de la compañia |
 
 Respuesta
 
