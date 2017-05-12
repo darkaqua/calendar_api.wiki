@@ -4,6 +4,8 @@ Solicitud
 GET /User/Company/Groups
 ```
 
+Parametros
+
 | Nombre | Tipo | Descripción |
 |---|---|---|
 | company_uuid | uuid | Identificador único de la compañia |
