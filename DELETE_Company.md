@@ -7,7 +7,7 @@ Parametros `QUERY`
 
 | Nombre | Tipo | Descripción |
 |---|---|:--:|
-| uuid | UUID | Identificado único de la compañia |
+| company_uuid | UUID | Identificado único de la compañia |
 
 Respuesta
 
