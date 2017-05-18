@@ -1,6 +1,6 @@
 Solicitud
 ```
-GET /User/Companies
+GET /User/Dates
 ```
 
 Respuesta
