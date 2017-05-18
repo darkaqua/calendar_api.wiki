@@ -2,6 +2,7 @@
 - [Company](./PUT_Company)
 - Company/[Group](./PUT_Company_Group)
 - Company/Group/[User](./PUT_Company_Group_User)
+- Company/Group/[Date](./PUT_Company_Group_Date)
 
 **DELETE**
 - [Company](./DELETE_Company)
