@@ -27,5 +27,6 @@
 - [Company](./GET_Company)
 - Company/[Users](./GET_Company_Users)
 - Company/[Groups](./GET_Company_Groups)
+- Company/[Group](./GET_Company_Group)
 - Info/[Version](./GET_Info_Version)
 - [Countries](./GET_Countries)
