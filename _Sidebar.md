@@ -18,6 +18,7 @@
 - Account/[Login](./POST_Account_Login)
 - Account/[Register](./POST_Account_Register)
 - Account/[Validator](./POST_Account_Validator)
+- Account/[Payment](./POST_Account_Payment)
 
 **GET**
 - [User](./GET_User)
