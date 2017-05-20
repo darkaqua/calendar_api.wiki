@@ -4,7 +4,7 @@ Solicitud
 PUT /Company/Group/User
 ```
 
-Parametros `JSON`
+Parametros
 
 | Nombre | Tipo | Descripción |
 |---|---|---|
