@@ -26,6 +26,7 @@
 |Account/[Login](./POST_Account_Login)| Permite realizar un login |
 |Account/[Register](./POST_Account_Register)| Permite registrar una cuente|
 |Account/[Validator](./POST_Account_Validator)| Permite verificar si las credenciales del usuario son validas |
+|Account/[Payment](./POST_Account_Payment)| Permite realizar un pago |
 
 ### GET
 |Path|Descripción|
