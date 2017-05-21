@@ -44,5 +44,7 @@
 |Company/[Group](./GET_Company_Group)| Devuelve un grupo de una compañia concreta |
 |Company/Group/[Users](./GET_Company_Group_Users)| Devuelve los usuarios de un grupo de una compañia concreta |
 |Company/Group/[Dates](./GET_Company_Group_Dates)| Devuelve las fechas de un grupo de una compañia concreta |
+|Company/Group/[Date](./GET_Company_Group_Date)| Devuelve la fecha de un grupo de una compañia concreta |
+|Company/Group/Date/[Users](./GET_Company_Group_Date_Users)| Devuelve los usuarios de una fecha de un grupo de una compañia concreta |
 |Info/[Version](./GET_Info_Version)| Devuelve la versión actual de la API |
 |[Countries](./GET_Countries)| Devuelve los paises y sus códigos disponibles |
