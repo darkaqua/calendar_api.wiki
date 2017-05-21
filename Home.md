@@ -16,6 +16,7 @@
 |Company/[User](./DELETE_Company_User)| Elimina a un usuario dentro de una compañia |
 |Company/[Group](./DELETE_Company_Group)| Elimina un grupo dentro de una compañia |
 |Company/Group/[User](./DLETE_Company_Group_User)| Elimina un usuario dentro de un grupo de una compañia |
+|Company/Group/[Date](./DLETE_Company_Group_Date)| Elimina una fecha dentro de un grupo de una compañia |
 
 ### POST
 |Path|Descripción|
