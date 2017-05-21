@@ -10,7 +10,7 @@
 - Company/[User](./DELETE_Company_User)
 - Company/[Group](./DELETE_Company_Group)
 - Company/Group/[User](./DELETE_Company_Group_User)
-- Company/Group/[Date](./DLETE_Company_Group_Date)
+- Company/Group/[Date](./DELETE_Company_Group_Date)
 
 **POST**
 - User/[Search](./POST_User_Search)
