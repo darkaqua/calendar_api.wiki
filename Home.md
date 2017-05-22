@@ -8,6 +8,7 @@
 |Company/[User](./PUT_Company_User)| Añade un usuario dentro de una compañia |
 |Company/Group/[User](./PUT_Company_Group_User)| Añade un usuario dentro de un grupo de una compañia |
 |Company/Group/[Date](./PUT_Company_Group_Date)| Añade una fecha dentro de un grupo de una compañia |
+|Company/Group/Date/[User](./PUT_Company_Group_Date_User)| Añade un usuario dentro de una fecha dentro de un grupo de una compañia |
 
 ### DELETE
 |Path|Descripción|
