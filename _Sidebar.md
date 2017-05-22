@@ -28,6 +28,7 @@
 - User/[Companies](./GET_User_Companies)
 - User/[Groups](./GET_User_Groups)
 - User/[Dates](./GET_User_Dates)
+- User/[UUID](./GET_User_UUID)
 - User/Company/[Groups](./GET_User_Company_Groups)
 - [Company](./GET_Company)
 - Company/[Users](./GET_Company_Users)
