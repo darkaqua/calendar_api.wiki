@@ -4,6 +4,7 @@
 - Company/[User](./PUT_Company_User)
 - Company/Group/[User](./PUT_Company_Group_User)
 - Company/Group/[Date](./PUT_Company_Group_Date)
+- Company/Group/Date/[User](./PUT_Company_Group_Date_User)
 
 **DELETE**
 - [Company](./DELETE_Company)
